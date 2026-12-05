@@ -7,75 +7,71 @@
   * { margin:0; padding:0; box-sizing:border-box; }
   html,body { width:1024px; height:1024px; overflow:hidden; }
   body {
-    background:#f4ead8; color:#1c2a38;
+    background:#f8f1dc; color:#23272b;
     font-family: Georgia, 'Times New Roman', serif;
-    padding:3px 10px 0 10px;
+    padding:5px 10px 0 10px;
   }
   .sans { font-family:'Arial Narrow', Arial, sans-serif; }
   /* ---------- top strip ---------- */
   .topstrip {
     display:flex; justify-content:space-between; align-items:baseline;
     font-family:'Arial Narrow', Arial, sans-serif; font-size:10px; letter-spacing:.14em;
-    color:#16324f; border-bottom:3px double #16324f; padding-bottom:1px;
+    color:#0e3a45; border-bottom:3px double #0e3a45; padding-bottom:2px;
   }
   /* ---------- masthead & deck ---------- */
-  .masthead { display:flex; align-items:center; justify-content:center; gap:16px; margin-top:2px; }
-  .masthead .globe { flex:none; width:62px; height:62px; }
-  .masttitle { text-align:center; }
-  .masttitle .t1 { font-size:40px; font-weight:700; color:#16324f; line-height:1.0; letter-spacing:.02em; white-space:nowrap; }
-  .masttitle .t2 { font-size:20px; font-weight:700; color:#16324f; line-height:1.1; margin-top:1px; letter-spacing:.05em; }
-  .dia { display:inline-block; background:#b3312a; transform:rotate(45deg); width:5px; height:5px; margin:0 5px; vertical-align:2px; }
-  .dia.big { width:7px; height:7px; margin:0 7px; vertical-align:3px; }
+  h1.masthead {
+    text-align:center; font-size:31px; font-weight:700; color:#0e3a45;
+    line-height:1.02; margin-top:3px; letter-spacing:.01em;
+  }
   .deck {
-    text-align:center; color:#b3312a; font-style:italic; font-size:13.5px; line-height:1.2;
-    border-top:1px solid #16324f; border-bottom:1px solid #16324f;
-    padding:2px 0 2px 0; margin-top:3px;
+    text-align:center; color:#bf3f2a; font-style:italic; font-size:13.5px; line-height:1.2;
+    border-top:1px solid #0e3a45; border-bottom:1px solid #0e3a45;
+    padding:2px 0 3px 0; margin-top:3px;
   }
   /* ---------- timeline ---------- */
   .timeline {
-    display:flex; align-items:baseline; gap:8px; margin-top:2px;
-    border-bottom:1px solid #a08c5f; padding-bottom:2px;
-    font-family:'Arial Narrow', Arial, sans-serif; font-size:9.8px; color:#33475c; white-space:nowrap;
+    display:flex; align-items:baseline; gap:8px; margin-top:4px;
+    border-bottom:1px solid #a08c5f; padding-bottom:3px;
+    font-family:'Arial Narrow', Arial, sans-serif; font-size:9.8px; color:#454b4a; white-space:nowrap;
   }
-  .timeline .tlabel { font-weight:700; letter-spacing:.1em; color:#b3312a; font-size:9.8px; flex:none; }
-  .timeline b { color:#16324f; }
+  .timeline .tlabel { font-weight:700; letter-spacing:.1em; color:#bf3f2a; font-size:9.8px; flex:none; }
+  .timeline b { color:#0e3a45; }
   /* ---------- numbers strip ---------- */
   .numbers {
-    display:flex; margin-top:2px; border-top:3px double #16324f; border-bottom:3px double #16324f; padding:1px 0 1px 0;
+    display:flex; margin-top:4px; border-bottom:2px solid #0e3a45; padding-bottom:3px;
   }
-  .num .dia { width:5px; height:5px; margin:0 4px 0 0; vertical-align:4px; }
   .num { flex:1; text-align:center; padding:0 4px; border-left:1px solid #d8c69c; }
   .num:first-child { border-left:none; }
-  .num .big { font-size:18px; font-weight:700; color:#16324f; line-height:1.05; }
-  .num .big.red { color:#b3312a; }
+  .num .big { font-size:18px; font-weight:700; color:#0e3a45; line-height:1.05; }
+  .num .big.red { color:#bf3f2a; }
   .num .lab { font-family:'Arial Narrow', Arial, sans-serif; font-size:8.4px; letter-spacing:.05em; color:#5a4a33; text-transform:uppercase; line-height:1.1; }
   /* ---------- panels ---------- */
-  .prow { display:grid; gap:6px; margin-top:4px; }
+  .prow { display:grid; gap:6px; margin-top:5px; }
   .prow.r3 { grid-template-columns:repeat(3, 1fr); }
   .prow.r4 { grid-template-columns:repeat(4, 1fr); }
-  .panel { border:1px solid #a08c5f; background:#fbf4e2; padding:4px 7px 4px 7px; display:flex; flex-direction:column; }
+  .panel { border:1px solid #a08c5f; background:#fdf8ea; padding:5px 7px 5px 7px; display:flex; flex-direction:column; }
   .scene {
-    position:relative; height:39px; background:#f1e7cf; border:1px solid #d8c69c; overflow:hidden; flex:none;
+    position:relative; height:42px; background:#f4ecd2; border:1px solid #d8c69c; overflow:hidden; flex:none;
   }
   .scene svg { position:absolute; inset:0; width:100%; height:100%; }
   .badge {
     position:absolute; top:3px; left:3px; z-index:2;
-    background:#b3312a; color:#fff; font-family:'Arial Narrow', Arial, sans-serif; font-weight:700;
+    background:#bf3f2a; color:#fff; font-family:'Arial Narrow', Arial, sans-serif; font-weight:700;
     font-size:10.5px; min-width:16px; height:16px; line-height:16px; text-align:center; border-radius:50%; padding:0 2px;
   }
   .chip {
     position:absolute; top:3px; right:3px; z-index:2;
-    background:#16324f; color:#f4ead8; font-family:'Arial Narrow', Arial, sans-serif; font-weight:700;
+    background:#0e3a45; color:#f8f1dc; font-family:'Arial Narrow', Arial, sans-serif; font-weight:700;
     font-size:8px; letter-spacing:.06em; padding:2px 5px; border-radius:2px;
   }
   .region {
     font-family:'Arial Narrow', Arial, sans-serif; font-size:9px; letter-spacing:.06em;
-    color:#16324f; font-weight:700; text-transform:uppercase; margin-top:3px;
+    color:#0e3a45; font-weight:700; text-transform:uppercase; margin-top:4px;
   }
-  .panel h3 { font-size:14.5px; line-height:1.08; color:#14273c; margin-top:1px; }
+  .panel h3 { font-size:14.5px; line-height:1.08; color:#0b2f39; margin-top:1px; }
   .panel p { font-size:10px; line-height:1.17; margin-top:2px; }
-  .why { margin-top:2px; font-size:9.3px; line-height:1.13; color:#33475c; }
-  .why b { font-family:'Arial Narrow', Arial, sans-serif; font-size:8.8px; letter-spacing:.05em; color:#b3312a; }
+  .why { margin-top:2px; font-size:9.3px; line-height:1.13; color:#454b4a; }
+  .why b { font-family:'Arial Narrow', Arial, sans-serif; font-size:8.8px; letter-spacing:.05em; color:#bf3f2a; }
   .footrow { display:flex; align-items:flex-end; justify-content:space-between; gap:6px; margin-top:auto; padding-top:3px; }
   .src { font-family:'Arial Narrow', Arial, sans-serif; font-size:8.3px; color:#7a6a4f; letter-spacing:.03em; }
   .pills { display:flex; gap:3px; flex:none; }
@@ -83,39 +79,35 @@
     font-family:'Arial Narrow', Arial, sans-serif; font-size:7.8px; font-weight:700;
     letter-spacing:.07em; color:#fff; padding:1.5px 5px; border-radius:2px;
   }
-  .pill.official { background:#16324f; }
-  .pill.confirmed { background:#2e7d46; }
+  .pill.official { background:#0e3a45; }
+  .pill.confirmed { background:#33784a; }
   .pill.reported { background:#a86f00; }
-  .pill.today { background:#b3312a; }
+  .pill.today { background:#bf3f2a; }
   /* ---------- bottom band ---------- */
-  .band { display:flex; gap:6px; margin-top:4px; }
-  .mappanel { flex:0 0 298px; border:1.5px solid #16324f; background:#fbf4e2; padding:4px 8px 4px 8px; }
-  .maptitle { font-family:'Arial Narrow', Arial, sans-serif; font-size:9.5px; font-weight:700; letter-spacing:.12em; color:#16324f; text-align:center; }
-  .maplegend { display:flex; gap:8px; margin-top:2px; font-family:'Arial Narrow', Arial, sans-serif; font-size:8.4px; line-height:1.3; color:#33475c; }
+  .band { display:flex; gap:6px; margin-top:5px; }
+  .mappanel { flex:0 0 372px; border:1.5px solid #0e3a45; background:#fdf8ea; padding:4px 5px 4px 5px; }
+  .maptitle { font-family:'Arial Narrow', Arial, sans-serif; font-size:9.5px; font-weight:700; letter-spacing:.12em; color:#0e3a45; text-align:center; }
+  .maplegend { display:flex; gap:8px; margin-top:2px; font-family:'Arial Narrow', Arial, sans-serif; font-size:8.4px; line-height:1.3; color:#454b4a; }
   .maplegend div { flex:1; }
-  .maplegend b { color:#b3312a; }
+  .maplegend b { color:#bf3f2a; }
   .mapnote { font-family:'Arial Narrow', Arial, sans-serif; font-size:7.5px; color:#7a6a4f; text-align:center; margin-top:2px; }
-  .alsopanel { flex:1; border:1px solid #a08c5f; background:#fbf4e2; padding:4px 8px; }
-  .alsotitle { font-family:'Arial Narrow', Arial, sans-serif; font-size:9.5px; font-weight:700; letter-spacing:.12em; color:#16324f; border-bottom:1px solid #d8c69c; padding-bottom:2px; }
+  .alsopanel { flex:1; border:1px solid #a08c5f; background:#fdf8ea; padding:4px 8px; }
+  .alsotitle { font-family:'Arial Narrow', Arial, sans-serif; font-size:9.5px; font-weight:700; letter-spacing:.12em; color:#0e3a45; border-bottom:1px solid #d8c69c; padding-bottom:2px; }
   .alsocols { display:flex; gap:10px; margin-top:3px; }
   .alsocol { flex:1; font-size:9.4px; line-height:1.2; }
   .alsocol div { margin-bottom:2px; }
-  .alsocol b.n { color:#b3312a; font-family:'Arial Narrow', Arial, sans-serif; font-size:9.6px; }
+  .alsocol b.n { color:#bf3f2a; font-family:'Arial Narrow', Arial, sans-serif; font-size:9.6px; }
   .alsocol .src2 { color:#7a6a4f; }
-  .sourced { flex:0 0 122px; border:1px solid #a08c5f; background:#fbf4e2; padding:4px 7px; }
-  .sourced .stitle { font-family:'Arial Narrow', Arial, sans-serif; font-size:8.8px; font-weight:700; letter-spacing:.08em; color:#16324f; line-height:1.25; }
-  .sourced p { font-family:'Arial Narrow', Arial, sans-serif; font-size:8.6px; line-height:1.35; color:#33475c; margin-top:3px; }
-  .sourced p b { color:#b3312a; font-size:8.2px; letter-spacing:.05em; }
+  .sourced { flex:0 0 106px; border:1px solid #a08c5f; background:#fdf8ea; padding:4px 7px; }
+  .sourced .stitle { font-family:'Arial Narrow', Arial, sans-serif; font-size:8.8px; font-weight:700; letter-spacing:.08em; color:#0e3a45; line-height:1.25; }
+  .sourced p { font-family:'Arial Narrow', Arial, sans-serif; font-size:8.6px; line-height:1.35; color:#454b4a; margin-top:3px; }
+  .sourced p b { color:#bf3f2a; font-size:8.2px; letter-spacing:.05em; }
   /* ---------- footer ---------- */
   .datecheck {
-    margin-top:4px; border:3px double #b3312a; padding:2px 8px; font-size:8.7px; line-height:1.28; position:relative;
+    margin-top:5px; border:1.5px solid #bf3f2a; padding:3px 8px; font-size:8.7px; line-height:1.28;
   }
-  .datecheck::before, .datecheck::after { content:""; position:absolute; width:9px; height:9px; border:0 solid #b3312a; }
-  .datecheck::before { top:-4px; left:-4px; border-top-width:2px; border-left-width:2px; }
-  .datecheck::after { bottom:-4px; right:-4px; border-bottom-width:2px; border-right-width:2px; }
-  .datecheck .dia { margin:0 4px 0 1px; vertical-align:1px; }
-  .datecheck b { color:#b3312a; font-family:'Arial Narrow', Arial, sans-serif; letter-spacing:.06em; }
-  .footline { display:flex; justify-content:space-between; gap:10px; margin-top:2px; font-family:'Arial Narrow', Arial, sans-serif; font-size:8.3px; color:#33475c; }
+  .datecheck b { color:#bf3f2a; font-family:'Arial Narrow', Arial, sans-serif; letter-spacing:.06em; }
+  .footline { display:flex; justify-content:space-between; gap:10px; margin-top:3px; font-family:'Arial Narrow', Arial, sans-serif; font-size:8.3px; color:#454b4a; }
   .footline .micro { color:#7a6a4f; letter-spacing:.04em; white-space:nowrap; }
 </style>
 </head>
@@ -123,53 +115,11 @@
 
 <div class="topstrip">
   <span><b>THE WORLD IN ONE DAY</b></span>
-  <span>ONE DAY &middot; ONE PAGE &middot; THE WHOLE WORLD</span>
   <span>27 SOURCED STORIES &middot; ALL DATED SAT 5 DEC 2026</span>
 </div>
 
-<div class="masthead">
-  <svg class="globe" viewBox="0 0 64 64" aria-hidden="true">
-    <defs><clipPath id="gcl"><circle cx="32" cy="32" r="28"/></clipPath></defs>
-    <circle cx="32" cy="32" r="28" fill="#fbf4e2"/>
-    <g clip-path="url(#gcl)" fill="none" stroke="#16324f" stroke-width="1.2" opacity="0.65">
-      <ellipse cx="32" cy="32" rx="11" ry="28"/>
-      <ellipse cx="32" cy="32" rx="21" ry="28"/>
-      <line x1="4" y1="32" x2="60" y2="32"/>
-      <path d="M9,20 Q32,25.5 55,20"/>
-      <path d="M9,44 Q32,38.5 55,44"/>
-    </g>
-    <circle cx="32" cy="32" r="28" fill="none" stroke="#16324f" stroke-width="2.4"/>
-    <g fill="#b3312a">
-      <path d="M21,15c-2.8,0-4.6,2-4.6,4.3c0,3.1,4.6,6.7,4.6,6.7s4.6-3.6,4.6-6.7c0-2.3-1.9-4.3-4.6-4.3Z"/>
-      <path d="M45,22c-2.3,0-3.8,1.7-3.8,3.6c0,2.6,3.8,5.6,3.8,5.6s3.8-3,3.8-5.6c0-1.9-1.5-3.6-3.8-3.6Z"/>
-      <path d="M30,40c-2.3,0-3.8,1.7-3.8,3.6c0,2.6,3.8,5.6,3.8,5.6s3.8-3,3.8-5.6c0-1.9-1.5-3.6-3.8-3.6Z"/>
-    </g>
-    <g fill="#fbf4e2"><circle cx="21" cy="19.3" r="1.7"/><circle cx="45" cy="25.6" r="1.4"/><circle cx="30" cy="43.6" r="1.4"/></g>
-  </svg>
-  <div class="masttitle">
-    <div class="t1">THE WORLD IN ONE DAY</div>
-    <div class="t2"><span class="dia big"></span>Saturday 5 December 2026<span class="dia big"></span></div>
-  </div>
-  <svg class="globe" viewBox="0 0 64 64" aria-hidden="true">
-    <defs><clipPath id="gcr"><circle cx="32" cy="32" r="28"/></clipPath></defs>
-    <circle cx="32" cy="32" r="28" fill="#fbf4e2"/>
-    <g clip-path="url(#gcr)" fill="none" stroke="#16324f" stroke-width="1.2" opacity="0.65">
-      <ellipse cx="32" cy="32" rx="11" ry="28"/>
-      <ellipse cx="32" cy="32" rx="21" ry="28"/>
-      <line x1="4" y1="32" x2="60" y2="32"/>
-      <path d="M9,20 Q32,25.5 55,20"/>
-      <path d="M9,44 Q32,38.5 55,44"/>
-    </g>
-    <circle cx="32" cy="32" r="28" fill="none" stroke="#16324f" stroke-width="2.4"/>
-    <g fill="#b3312a">
-      <path d="M43,15c-2.8,0-4.6,2-4.6,4.3c0,3.1,4.6,6.7,4.6,6.7s4.6-3.6,4.6-6.7c0-2.3-1.9-4.3-4.6-4.3Z"/>
-      <path d="M19,22c-2.3,0-3.8,1.7-3.8,3.6c0,2.6,3.8,5.6,3.8,5.6s3.8-3,3.8-5.6c0-1.9-1.5-3.6-3.8-3.6Z"/>
-      <path d="M36,40c-2.3,0-3.8,1.7-3.8,3.6c0,2.6,3.8,5.6,3.8,5.6s3.8-3,3.8-5.6c0-1.9-1.5-3.6-3.8-3.6Z"/>
-    </g>
-    <g fill="#fbf4e2"><circle cx="43" cy="19.3" r="1.7"/><circle cx="19" cy="25.6" r="1.4"/><circle cx="36" cy="43.6" r="1.4"/></g>
-  </svg>
-</div>
-<div class="deck">Gambia votes on Barrow&rsquo;s third term &middot; Bitcoin crashes through $44,000 &middot; Ukraine orders all-day power cuts &middot; Fort Hood execution set &mdash; all dated 5 Dec</div>
+<h1 class="masthead">Saturday 5 December 2026</h1>
+<div class="deck">Gambia votes on Barrow&rsquo;s third term &middot; Ukraine all-day power cuts &middot; Fort Hood execution set &middot; SpiceJet halts flights &mdash; all dated 5 Dec</div>
 
 <div class="timeline">
   <span class="tlabel">THE DAY IN UTC</span>
@@ -177,12 +127,12 @@
 </div>
 
 <div class="numbers">
-  <div class="num"><div class="big"><span class="dia"></span>1,146,474</div><div class="lab">Gambia&rsquo;s registered voters</div></div>
-  <div class="num"><div class="big red"><span class="dia"></span>$44,446</div><div class="lab">Bitcoin&rsquo;s low, 06:06 UTC</div></div>
-  <div class="num"><div class="big"><span class="dia"></span>28th</div><div class="lab">Zaporizhzhia plant blackout</div></div>
-  <div class="num"><div class="big"><span class="dia"></span>65 yrs</div><div class="lab">Since the last US military execution</div></div>
-  <div class="num"><div class="big"><span class="dia"></span>6 days</div><div class="lab">SpiceJet&rsquo;s flight suspension</div></div>
-  <div class="num"><div class="big red"><span class="dia"></span>26</div><div class="lab">Dead in the Fujian tunnel</div></div>
+  <div class="num"><div class="big">1.1M+</div><div class="lab">Gambia voters</div></div>
+  <div class="num"><div class="big">28th</div><div class="lab">Zaporizhzhia plant blackout</div></div>
+  <div class="num"><div class="big">65 yrs</div><div class="lab">Since the last US military execution</div></div>
+  <div class="num"><div class="big">6 days</div><div class="lab">SpiceJet&rsquo;s flight suspension</div></div>
+  <div class="num"><div class="big red">$44,446</div><div class="lab">Bitcoin&rsquo;s low, 06:06 UTC</div></div>
+  <div class="num"><div class="big red">26</div><div class="lab">Dead in the Fujian tunnel</div></div>
 </div>
 
 <!-- ================= ROW 1 ================= -->
@@ -192,17 +142,17 @@
     <div class="scene">
       <span class="badge">1</span><span class="chip">1.1M+ VOTERS</span>
       <svg viewBox="0 0 300 56" preserveAspectRatio="xMidYMid slice">
-        <rect x="0" y="0" width="300" height="56" fill="#f1e7cf"/>
-        <circle cx="52" cy="11" r="3.2" fill="#b3312a"/><circle cx="66" cy="8" r="3.2" fill="#2e5f9e"/><circle cx="80" cy="12" r="3.2" fill="#2e7d46"/>
+        <rect x="0" y="0" width="300" height="56" fill="#f4ecd2"/>
+        <circle cx="52" cy="11" r="3.2" fill="#bf3f2a"/><circle cx="66" cy="8" r="3.2" fill="#1e6a7a"/><circle cx="80" cy="12" r="3.2" fill="#33784a"/>
         <path d="M64,15 L64,20" stroke="#5a4a33" stroke-width="1.6" stroke-dasharray="3 2"/>
         <path d="M34,23 h68 l-6,25 a6,6 0 0 1 -6,4 H46 a6,6 0 0 1 -6,-4 Z" fill="#8a6f45"/>
         <ellipse cx="68" cy="23" rx="34" ry="5" fill="#5a4a33"/>
-        <ellipse cx="68" cy="23" rx="13" ry="2.4" fill="#1c2a38"/>
-        <rect x="150" y="10" width="120" height="9" fill="#b3312a"/>
-        <rect x="150" y="19" width="120" height="9" fill="#2e5f9e"/>
-        <rect x="150" y="28" width="120" height="9" fill="#2e7d46"/>
-        <line x1="150" y1="8" x2="150" y2="52" stroke="#16324f" stroke-width="3"/>
-        <circle cx="196" cy="47" r="4.5" fill="#b3312a"/><circle cx="216" cy="49" r="4.5" fill="#2e5f9e"/><circle cx="236" cy="47" r="4.5" fill="#2e7d46"/><circle cx="256" cy="49" r="4.5" fill="#f0c869"/>
+        <ellipse cx="68" cy="23" rx="13" ry="2.4" fill="#23272b"/>
+        <rect x="150" y="10" width="120" height="9" fill="#bf3f2a"/>
+        <rect x="150" y="19" width="120" height="9" fill="#1e6a7a"/>
+        <rect x="150" y="28" width="120" height="9" fill="#33784a"/>
+        <line x1="150" y1="8" x2="150" y2="52" stroke="#0e3a45" stroke-width="3"/>
+        <circle cx="196" cy="47" r="4.5" fill="#bf3f2a"/><circle cx="216" cy="49" r="4.5" fill="#1e6a7a"/><circle cx="236" cy="47" r="4.5" fill="#33784a"/><circle cx="256" cy="49" r="4.5" fill="#f0c869"/>
         <line x1="0" y1="53" x2="300" y2="53" stroke="#a08c5f" stroke-width="2.5"/>
       </svg>
     </div>
@@ -212,43 +162,22 @@
     <div class="why"><b>WHY IT MATTERS &mdash;</b> Only the second vote since Jammeh&rsquo;s 2017 ouster, testing West African term-limit norms.</div>
     <div class="footrow"><span class="src">IEC &middot; ECOWAS &middot; Reuters</span><span class="pills"><span class="pill official">OFFICIAL</span></span></div>
   </div>
-
   <div class="panel">
     <div class="scene">
-      <span class="badge">2</span><span class="chip">&minus;14% IN 24H</span>
+      <span class="badge">2</span><span class="chip">28TH BLACKOUT</span>
       <svg viewBox="0 0 300 56" preserveAspectRatio="xMidYMid slice">
-        <rect x="0" y="0" width="300" height="56" fill="#16324f"/>
-        <line x1="10" y1="17" x2="290" y2="17" stroke="#7fa3c4" stroke-width="1" stroke-dasharray="5 3"/>
-        <text x="12" y="13" font-family="Arial Narrow, Arial" font-size="9" fill="#7fa3c4">$50,000</text>
-        <polyline points="14,8 70,11 120,18 168,28 214,38 252,47 282,51" fill="none" stroke="#e2544a" stroke-width="3"/>
-        <circle cx="282" cy="51" r="3.5" fill="#e2544a"/>
-        <text x="230" y="33" font-family="Georgia, serif" font-size="25" font-weight="700" fill="#f0c869">&#8383;</text>
-        <path d="M96,39 l9,10 l9,-10" fill="none" stroke="#e2544a" stroke-width="3"/>
-      </svg>
-    </div>
-    <div class="region">Global Markets</div>
-    <h3>Bitcoin crashes through $44,000 in quantum-panic sell-off</h3>
-    <p>Bitcoin fell below $50,000 for the first time since 2024, sliding to $44,446 by 06:06 UTC after an NSA/CISA warning that AI and quantum advances threaten today&rsquo;s cryptography. $3.79bn was liquidated; the crypto market fell under $2tn.</p>
-    <div class="why"><b>WHY IT MATTERS &mdash;</b> The first break under $50,000 since 2024 puts every wallet on notice.</div>
-    <div class="footrow"><span class="src">AFP &middot; CoinDesk &middot; Investopedia</span><span class="pills"><span class="pill confirmed">CONFIRMED</span></span></div>
-  </div>
-
-  <div class="panel">
-    <div class="scene">
-      <span class="badge">3</span><span class="chip">28TH BLACKOUT</span>
-      <svg viewBox="0 0 300 56" preserveAspectRatio="xMidYMid slice">
-        <rect x="0" y="0" width="300" height="56" fill="#31445c"/>
-        <path d="M120,52 L146,8 L172,52" fill="none" stroke="#0e1a28" stroke-width="5"/>
-        <line x1="128" y1="31" x2="164" y2="31" stroke="#0e1a28" stroke-width="3.5"/>
-        <line x1="134" y1="42" x2="158" y2="42" stroke="#0e1a28" stroke-width="3.5"/>
-        <line x1="112" y1="17" x2="180" y2="17" stroke="#0e1a28" stroke-width="4"/>
-        <path d="M10,17 q50,10 102,1" fill="none" stroke="#0e1a28" stroke-width="2.5"/>
-        <path d="M180,18 q40,9 66,2" fill="none" stroke="#0e1a28" stroke-width="2.5"/>
-        <path d="M246,20 q13,7 11,18" fill="none" stroke="#0e1a28" stroke-width="2.5" stroke-dasharray="4 3"/>
+        <rect x="0" y="0" width="300" height="56" fill="#17424e"/>
+        <path d="M120,52 L146,8 L172,52" fill="none" stroke="#0a2b33" stroke-width="5"/>
+        <line x1="128" y1="31" x2="164" y2="31" stroke="#0a2b33" stroke-width="3.5"/>
+        <line x1="134" y1="42" x2="158" y2="42" stroke="#0a2b33" stroke-width="3.5"/>
+        <line x1="112" y1="17" x2="180" y2="17" stroke="#0a2b33" stroke-width="4"/>
+        <path d="M10,17 q50,10 102,1" fill="none" stroke="#0a2b33" stroke-width="2.5"/>
+        <path d="M180,18 q40,9 66,2" fill="none" stroke="#0a2b33" stroke-width="2.5"/>
+        <path d="M246,20 q13,7 11,18" fill="none" stroke="#0a2b33" stroke-width="2.5" stroke-dasharray="4 3"/>
         <path d="M252,28 l2.5,6 l6,-1.5 l-3.5,5.5 l6,1 l-7.5,6 l-.8,-6 l-5,1.5 l3,-5.5 l-6,-.8 Z" fill="#f0c869"/>
-        <rect x="24" y="42" width="16" height="10" fill="#0e1a28"/><rect x="48" y="39" width="13" height="13" fill="#0e1a28"/>
-        <rect x="216" y="43" width="15" height="9" fill="#0e1a28"/>
-        <line x1="0" y1="53" x2="300" y2="53" stroke="#0e1a28" stroke-width="3"/>
+        <rect x="24" y="42" width="16" height="10" fill="#0a2b33"/><rect x="48" y="39" width="13" height="13" fill="#0a2b33"/>
+        <rect x="216" y="43" width="15" height="9" fill="#0a2b33"/>
+        <line x1="0" y1="53" x2="300" y2="53" stroke="#0a2b33" stroke-width="3"/>
       </svg>
     </div>
     <div class="region">Ukraine &middot; Energy &amp; War</div>
@@ -257,77 +186,25 @@
     <div class="why"><b>WHY IT MATTERS &mdash;</b> Winter grid strain deepens while nuclear cooling relies on backup lines and diesels.</div>
     <div class="footrow"><span class="src">Ukrenergo &middot; IAEA &middot; Ukrinform</span><span class="pills"><span class="pill official">OFFICIAL</span></span></div>
   </div>
-
-</div>
-
-<!-- ================= ROW 2 ================= -->
-<div class="prow r4">
-
   <div class="panel">
     <div class="scene">
-      <span class="badge">4</span><span class="chip">PILOT SAVED</span>
+      <span class="badge">3</span><span class="chip">FIRST IN 65 YRS</span>
       <svg viewBox="0 0 300 56" preserveAspectRatio="xMidYMid slice">
-        <rect x="0" y="0" width="300" height="56" fill="#dcebf5"/>
-        <path d="M18,20 L66,13 L104,16 L128,22 L102,28 L58,30 L34,26 Z" fill="#16324f"/>
-        <path d="M32,17 L20,6 L36,5 L48,14 Z" fill="#16324f"/>
-        <path d="M196,12 a30,16 0 0 1 60,0 Z" fill="#b3312a"/>
-        <line x1="210" y1="11" x2="222" y2="30" stroke="#16324f" stroke-width="2.2"/>
-        <line x1="240" y1="11" x2="233" y2="30" stroke="#16324f" stroke-width="2.2"/>
-        <circle cx="228" cy="34" r="3.6" fill="#16324f"/>
-        <line x1="228" y1="38" x2="228" y2="45" stroke="#16324f" stroke-width="2.6"/>
-        <path d="M52,46 L108,46 L100,53 L62,53 Z" fill="#16324f"/>
-        <rect x="74" y="40" width="13" height="6" fill="#16324f"/>
-        <path d="M0,54 q10,-3 20,0 t20,0 t20,0 t20,0 t20,0 t20,0 t20,0 t20,0 t20,0 t20,0 t20,0 t20,0 t20,0 t20,0 t20,0" fill="none" stroke="#4a90c2" stroke-width="2.4"/>
-      </svg>
-    </div>
-    <div class="region">Strait of Hormuz &middot; Middle East</div>
-    <h3>US F-16 goes down near Hormuz; pilot rescued by drone boat</h3>
-    <p>A US F-16 was lost near the strait; Trump said the pilot ejected, was picked up by an unmanned drone boat and is &lsquo;in great shape&rsquo;. Officials suspect a surface-to-air missile; CENTCOM is investigating; Iran claimed friendly fire.</p>
-    <div class="why"><b>WHY IT MATTERS &mdash;</b> A US jet lost over the world&rsquo;s oil chokepoint risks a wider US&ndash;Iran clash.</div>
-    <div class="footrow"><span class="src">WSJ &middot; CBS &middot; DW</span><span class="pills"><span class="pill reported">REPORTED</span></span></div>
-  </div>
-
-  <div class="panel">
-    <div class="scene">
-      <span class="badge">5</span><span class="chip">26 DEAD</span>
-      <svg viewBox="0 0 300 56" preserveAspectRatio="xMidYMid slice">
-        <rect x="0" y="0" width="300" height="56" fill="#f1e7cf"/>
-        <path d="M6,53 L66,12 L120,4 L180,12 L234,4 L294,53 Z" fill="#d8c69c" stroke="#b3a077" stroke-width="2"/>
-        <path d="M96,53 L96,34 a54,26 0 0 1 108,0 L204,53 Z" fill="#16324f"/>
-        <path d="M112,53 L112,37 a38,18 0 0 1 76,0 L188,53 Z" fill="#f4ead8"/>
-        <rect x="128" y="41" width="34" height="10" fill="#5a4a33"/>
-        <rect x="120" y="45" width="9" height="6" fill="#5a4a33"/>
-        <circle cx="137" cy="50" r="3.2" fill="#1c2a38"/><circle cx="154" cy="50" r="3.2" fill="#1c2a38"/>
-        <path d="M146,40 q-6,-11 2,-17 q2,6 7,7 q5,-5 3,-11 q11,8 7,19 Z" fill="#b3312a"/>
-        <path d="M149,40 q-3,-6 1,-9 q1,3 4,4 q3,-3 2,-6 q6,5 4,11 Z" fill="#f0c869"/>
-      </svg>
-    </div>
-    <div class="region">Fujian &middot; China</div>
-    <h3>Truck fire in Fujian tunnel kills 26</h3>
-    <p>A semi-trailer caught fire around midnight in the 2.4 km Jikeng Tunnel at Fuding; 22 died at the scene and 4 in hospital. The driver is in custody.</p>
-    <div class="why"><b>WHY IT MATTERS &mdash;</b> A midnight fire in a 2.4 km tunnel &mdash; expressway freight safety faces hard questions.</div>
-    <div class="footrow"><span class="src">Xinhua &middot; China Daily</span><span class="pills"><span class="pill official">OFFICIAL</span></span></div>
-  </div>
-
-  <div class="panel">
-    <div class="scene">
-      <span class="badge">6</span><span class="chip">FIRST IN 65 YRS</span>
-      <svg viewBox="0 0 300 56" preserveAspectRatio="xMidYMid slice">
-        <rect x="0" y="0" width="300" height="56" fill="#f1e7cf"/>
-        <path d="M60,14 L150,3 L240,14 Z" fill="#16324f"/>
-        <g fill="#16324f"><rect x="72" y="19" width="13" height="23"/><rect x="106" y="19" width="13" height="23"/><rect x="140" y="19" width="13" height="23"/><rect x="174" y="19" width="13" height="23"/><rect x="208" y="19" width="13" height="23"/></g>
-        <rect x="62" y="44" width="176" height="5" fill="#16324f"/>
-        <rect x="54" y="50" width="192" height="4" fill="#16324f"/>
-        <line x1="268" y1="9" x2="268" y2="38" stroke="#16324f" stroke-width="3"/>
-        <circle cx="268" cy="6" r="3" fill="#16324f"/>
-        <line x1="254" y1="12" x2="282" y2="12" stroke="#16324f" stroke-width="2.4"/>
-        <line x1="254" y1="12" x2="248" y2="24" stroke="#16324f" stroke-width="1.6"/>
-        <line x1="254" y1="12" x2="260" y2="24" stroke="#16324f" stroke-width="1.6"/>
-        <line x1="282" y1="12" x2="276" y2="24" stroke="#16324f" stroke-width="1.6"/>
-        <line x1="282" y1="12" x2="288" y2="24" stroke="#16324f" stroke-width="1.6"/>
-        <path d="M246,25 a8,5.5 0 0 0 16,0 Z" fill="#b3312a"/>
-        <path d="M274,25 a8,5.5 0 0 0 16,0 Z" fill="#b3312a"/>
-        <line x1="258" y1="38" x2="278" y2="38" stroke="#16324f" stroke-width="3"/>
+        <rect x="0" y="0" width="300" height="56" fill="#f4ecd2"/>
+        <path d="M60,14 L150,3 L240,14 Z" fill="#0e3a45"/>
+        <g fill="#0e3a45"><rect x="72" y="19" width="13" height="23"/><rect x="106" y="19" width="13" height="23"/><rect x="140" y="19" width="13" height="23"/><rect x="174" y="19" width="13" height="23"/><rect x="208" y="19" width="13" height="23"/></g>
+        <rect x="62" y="44" width="176" height="5" fill="#0e3a45"/>
+        <rect x="54" y="50" width="192" height="4" fill="#0e3a45"/>
+        <line x1="268" y1="9" x2="268" y2="38" stroke="#0e3a45" stroke-width="3"/>
+        <circle cx="268" cy="6" r="3" fill="#0e3a45"/>
+        <line x1="254" y1="12" x2="282" y2="12" stroke="#0e3a45" stroke-width="2.4"/>
+        <line x1="254" y1="12" x2="248" y2="24" stroke="#0e3a45" stroke-width="1.6"/>
+        <line x1="254" y1="12" x2="260" y2="24" stroke="#0e3a45" stroke-width="1.6"/>
+        <line x1="282" y1="12" x2="276" y2="24" stroke="#0e3a45" stroke-width="1.6"/>
+        <line x1="282" y1="12" x2="288" y2="24" stroke="#0e3a45" stroke-width="1.6"/>
+        <path d="M246,25 a8,5.5 0 0 0 16,0 Z" fill="#bf3f2a"/>
+        <path d="M274,25 a8,5.5 0 0 0 16,0 Z" fill="#bf3f2a"/>
+        <line x1="258" y1="38" x2="278" y2="38" stroke="#0e3a45" stroke-width="3"/>
       </svg>
     </div>
     <div class="region">United States &middot; Justice</div>
@@ -337,15 +214,20 @@
     <div class="footrow"><span class="src">SCOTUS &middot; Reuters &middot; AP</span><span class="pills"><span class="pill official">OFFICIAL</span><span class="pill today">TODAY</span></span></div>
   </div>
 
+</div>
+
+<!-- ================= ROW 2 ================= -->
+<div class="prow r4">
+
   <div class="panel">
     <div class="scene">
-      <span class="badge">7</span><span class="chip">6-DAY HALT</span>
+      <span class="badge">4</span><span class="chip">6-DAY HALT</span>
       <svg viewBox="0 0 300 56" preserveAspectRatio="xMidYMid slice">
         <rect x="0" y="0" width="300" height="56" fill="#dcebf5"/>
-        <path d="M196,24 l-13,-15 q-2,-3 3,-3 l15,1 q5,0 8,4 l9,13 Z" fill="#b3312a"/>
-        <path d="M28,36 q0,-11 22,-12 l118,-3 q34,-1 62,7 l42,10 q10,2 8,6 q-2,4 -14,4 L52,47 q-24,0 -24,-11 Z" fill="#fbf4e2" stroke="#16324f" stroke-width="2.4"/>
-        <g fill="#7fa3c4"><rect x="86" y="29" width="9" height="5" rx="2"/><rect x="102" y="29" width="9" height="5" rx="2"/><rect x="118" y="29" width="9" height="5" rx="2"/><rect x="134" y="29" width="9" height="5" rx="2"/><rect x="150" y="29" width="9" height="5" rx="2"/><rect x="166" y="29" width="9" height="5" rx="2"/></g>
-        <circle cx="84" cy="48" r="5" fill="#16324f"/><circle cx="216" cy="48" r="5" fill="#16324f"/>
+        <path d="M196,24 l-13,-15 q-2,-3 3,-3 l15,1 q5,0 8,4 l9,13 Z" fill="#bf3f2a"/>
+        <path d="M28,36 q0,-11 22,-12 l118,-3 q34,-1 62,7 l42,10 q10,2 8,6 q-2,4 -14,4 L52,47 q-24,0 -24,-11 Z" fill="#fdf8ea" stroke="#0e3a45" stroke-width="2.4"/>
+        <g fill="#86b6bd"><rect x="86" y="29" width="9" height="5" rx="2"/><rect x="102" y="29" width="9" height="5" rx="2"/><rect x="118" y="29" width="9" height="5" rx="2"/><rect x="134" y="29" width="9" height="5" rx="2"/><rect x="150" y="29" width="9" height="5" rx="2"/><rect x="166" y="29" width="9" height="5" rx="2"/></g>
+        <circle cx="84" cy="48" r="5" fill="#0e3a45"/><circle cx="216" cy="48" r="5" fill="#0e3a45"/>
         <path d="M262,50 l6,-11 l6,11 Z" fill="#c96a1e"/>
         <line x1="0" y1="52" x2="300" y2="52" stroke="#a08c5f" stroke-width="2.5"/>
       </svg>
@@ -355,6 +237,69 @@
     <p>The cash-strapped carrier suspends commercial scheduled flights 5&ndash;10 December, charters only, amid soaring jet-fuel costs and lease pressures; it resumes 11 December on a revised timetable.</p>
     <div class="why"><b>WHY IT MATTERS &mdash;</b> A flag carrier pausing its whole schedule shows how hard fuel costs now bite.</div>
     <div class="footrow"><span class="src">The Hindu &middot; Reuters &middot; Times of India</span><span class="pills"><span class="pill official">OFFICIAL</span></span></div>
+  </div>
+  <div class="panel">
+    <div class="scene">
+      <span class="badge">5</span><span class="chip">&minus;14% IN 24H</span>
+      <svg viewBox="0 0 300 56" preserveAspectRatio="xMidYMid slice">
+        <rect x="0" y="0" width="300" height="56" fill="#0e3a45"/>
+        <line x1="10" y1="17" x2="290" y2="17" stroke="#86b6bd" stroke-width="1" stroke-dasharray="5 3"/>
+        <text x="12" y="13" font-family="Arial Narrow, Arial" font-size="9" fill="#86b6bd">$50,000</text>
+        <polyline points="14,8 70,11 120,18 168,28 214,38 252,47 282,51" fill="none" stroke="#d9603f" stroke-width="3"/>
+        <circle cx="282" cy="51" r="3.5" fill="#d9603f"/>
+        <text x="230" y="33" font-family="Georgia, serif" font-size="25" font-weight="700" fill="#f0c869">&#8383;</text>
+        <path d="M96,39 l9,10 l9,-10" fill="none" stroke="#d9603f" stroke-width="3"/>
+      </svg>
+    </div>
+    <div class="region">Global Markets</div>
+    <h3>Bitcoin crashes through $44,000 in quantum-panic sell-off</h3>
+    <p>Bitcoin fell below $50,000 for the first time since 2024, sliding to $44,446 by 06:06 UTC after an NSA/CISA warning that AI and quantum advances threaten today&rsquo;s cryptography. $3.79bn was liquidated; the crypto market fell under $2tn.</p>
+    <div class="why"><b>WHY IT MATTERS &mdash;</b> The first break under $50,000 since 2024 puts every wallet on notice.</div>
+    <div class="footrow"><span class="src">AFP &middot; CoinDesk &middot; Investopedia</span><span class="pills"><span class="pill confirmed">CONFIRMED</span></span></div>
+  </div>
+  <div class="panel">
+    <div class="scene">
+      <span class="badge">6</span><span class="chip">PILOT SAVED</span>
+      <svg viewBox="0 0 300 56" preserveAspectRatio="xMidYMid slice">
+        <rect x="0" y="0" width="300" height="56" fill="#dcebf5"/>
+        <path d="M18,20 L66,13 L104,16 L128,22 L102,28 L58,30 L34,26 Z" fill="#0e3a45"/>
+        <path d="M32,17 L20,6 L36,5 L48,14 Z" fill="#0e3a45"/>
+        <path d="M196,12 a30,16 0 0 1 60,0 Z" fill="#bf3f2a"/>
+        <line x1="210" y1="11" x2="222" y2="30" stroke="#0e3a45" stroke-width="2.2"/>
+        <line x1="240" y1="11" x2="233" y2="30" stroke="#0e3a45" stroke-width="2.2"/>
+        <circle cx="228" cy="34" r="3.6" fill="#0e3a45"/>
+        <line x1="228" y1="38" x2="228" y2="45" stroke="#0e3a45" stroke-width="2.6"/>
+        <path d="M52,46 L108,46 L100,53 L62,53 Z" fill="#0e3a45"/>
+        <rect x="74" y="40" width="13" height="6" fill="#0e3a45"/>
+        <path d="M0,54 q10,-3 20,0 t20,0 t20,0 t20,0 t20,0 t20,0 t20,0 t20,0 t20,0 t20,0 t20,0 t20,0 t20,0 t20,0 t20,0" fill="none" stroke="#3d8b97" stroke-width="2.4"/>
+      </svg>
+    </div>
+    <div class="region">Strait of Hormuz &middot; Middle East</div>
+    <h3>US F-16 goes down near Hormuz; pilot rescued by drone boat</h3>
+    <p>A US F-16 was lost near the strait; Trump said the pilot ejected, was picked up by an unmanned drone boat and is &lsquo;in great shape&rsquo;. Officials suspect a surface-to-air missile; CENTCOM is investigating; Iran claimed friendly fire.</p>
+    <div class="why"><b>WHY IT MATTERS &mdash;</b> A US jet lost over the world&rsquo;s oil chokepoint risks a wider US&ndash;Iran clash.</div>
+    <div class="footrow"><span class="src">WSJ &middot; CBS &middot; DW</span><span class="pills"><span class="pill reported">REPORTED</span></span></div>
+  </div>
+  <div class="panel">
+    <div class="scene">
+      <span class="badge">7</span><span class="chip">26 DEAD</span>
+      <svg viewBox="0 0 300 56" preserveAspectRatio="xMidYMid slice">
+        <rect x="0" y="0" width="300" height="56" fill="#f4ecd2"/>
+        <path d="M6,53 L66,12 L120,4 L180,12 L234,4 L294,53 Z" fill="#d8c69c" stroke="#b3a077" stroke-width="2"/>
+        <path d="M96,53 L96,34 a54,26 0 0 1 108,0 L204,53 Z" fill="#0e3a45"/>
+        <path d="M112,53 L112,37 a38,18 0 0 1 76,0 L188,53 Z" fill="#f8f1dc"/>
+        <rect x="128" y="41" width="34" height="10" fill="#5a4a33"/>
+        <rect x="120" y="45" width="9" height="6" fill="#5a4a33"/>
+        <circle cx="137" cy="50" r="3.2" fill="#23272b"/><circle cx="154" cy="50" r="3.2" fill="#23272b"/>
+        <path d="M146,40 q-6,-11 2,-17 q2,6 7,7 q5,-5 3,-11 q11,8 7,19 Z" fill="#bf3f2a"/>
+        <path d="M149,40 q-3,-6 1,-9 q1,3 4,4 q3,-3 2,-6 q6,5 4,11 Z" fill="#f0c869"/>
+      </svg>
+    </div>
+    <div class="region">Fujian &middot; China</div>
+    <h3>Truck fire in Fujian tunnel kills 26</h3>
+    <p>A semi-trailer caught fire around midnight in the 2.4 km Jikeng Tunnel at Fuding; 22 died at the scene and 4 in hospital. The driver is in custody.</p>
+    <div class="why"><b>WHY IT MATTERS &mdash;</b> A midnight fire in a 2.4 km tunnel &mdash; expressway freight safety faces hard questions.</div>
+    <div class="footrow"><span class="src">Xinhua &middot; China Daily</span><span class="pills"><span class="pill official">OFFICIAL</span></span></div>
   </div>
 
 </div>
@@ -366,15 +311,15 @@
     <div class="scene">
       <span class="badge">8</span><span class="chip">&asymp;24 HOSTAGES</span>
       <svg viewBox="0 0 300 56" preserveAspectRatio="xMidYMid slice">
-        <rect x="0" y="0" width="300" height="56" fill="#f1e7cf"/>
-        <path d="M96,52 L126,7 L156,52" fill="none" stroke="#16324f" stroke-width="5"/>
-        <line x1="106" y1="31" x2="146" y2="31" stroke="#16324f" stroke-width="3.5"/>
-        <line x1="113" y1="42" x2="139" y2="42" stroke="#16324f" stroke-width="3.5"/>
-        <circle cx="126" cy="7" r="7" fill="none" stroke="#b3312a" stroke-width="4"/>
+        <rect x="0" y="0" width="300" height="56" fill="#f4ecd2"/>
+        <path d="M96,52 L126,7 L156,52" fill="none" stroke="#0e3a45" stroke-width="5"/>
+        <line x1="106" y1="31" x2="146" y2="31" stroke="#0e3a45" stroke-width="3.5"/>
+        <line x1="113" y1="42" x2="139" y2="42" stroke="#0e3a45" stroke-width="3.5"/>
+        <circle cx="126" cy="7" r="7" fill="none" stroke="#bf3f2a" stroke-width="4"/>
         <path d="M196,52 L218,32 L240,52 Z" fill="#5a4a33"/>
         <path d="M232,52 L248,38 L264,52 Z" fill="#8a6f45"/>
         <rect x="36" y="42" width="34" height="10" fill="#5a4a33"/>
-        <circle cx="45" cy="51" r="3.2" fill="#1c2a38"/><circle cx="62" cy="51" r="3.2" fill="#1c2a38"/>
+        <circle cx="45" cy="51" r="3.2" fill="#23272b"/><circle cx="62" cy="51" r="3.2" fill="#23272b"/>
         <line x1="0" y1="54" x2="300" y2="54" stroke="#a08c5f" stroke-width="2.5"/>
       </svg>
     </div>
@@ -384,19 +329,18 @@
     <div class="why"><b>WHY IT MATTERS &mdash;</b> Pakistan&rsquo;s flagship foreign mining project is now a hostage crisis.</div>
     <div class="footrow"><span class="src">Reuters &middot; SCMP</span><span class="pills"><span class="pill confirmed">CONFIRMED</span></span></div>
   </div>
-
   <div class="panel">
     <div class="scene">
       <span class="badge">9</span><span class="chip">3RD NIGHT</span>
       <svg viewBox="0 0 300 56" preserveAspectRatio="xMidYMid slice">
-        <rect x="0" y="0" width="300" height="56" fill="#31445c"/>
-        <path d="M52,20 L96,6 L103,13 L62,29 Z" fill="#e2544a"/>
+        <rect x="0" y="0" width="300" height="56" fill="#17424e"/>
+        <path d="M52,20 L96,6 L103,13 L62,29 Z" fill="#d9603f"/>
         <path d="M54,22 q-12,1 -19,8 q11,1 17,-3 Z" fill="#f0c869"/>
         <path d="M200,3 l3,8 l8,-2 l-5,6 l7,4 l-9,1 l1,8 l-5,-6 l-5,6 l1,-8 l-9,-1 l7,-4 l-5,-6 l8,2 Z" fill="#f0c869"/>
-        <path d="M168,10 L198,18 L198,30 C198,40 184,46 168,49 C152,46 138,40 138,30 L138,18 Z" fill="#2e7d46"/>
-        <path d="M150,29 l11,10 l20,-20" fill="none" stroke="#f4ead8" stroke-width="6"/>
-        <g fill="#0e1a28"><rect x="238" y="42" width="12" height="11"/><rect x="256" y="37" width="10" height="16"/><rect x="24" y="44" width="11" height="9"/></g>
-        <line x1="0" y1="53" x2="300" y2="53" stroke="#0e1a28" stroke-width="3"/>
+        <path d="M168,10 L198,18 L198,30 C198,40 184,46 168,49 C152,46 138,40 138,30 L138,18 Z" fill="#33784a"/>
+        <path d="M150,29 l11,10 l20,-20" fill="none" stroke="#f8f1dc" stroke-width="6"/>
+        <g fill="#0a2b33"><rect x="238" y="42" width="12" height="11"/><rect x="256" y="37" width="10" height="16"/><rect x="24" y="44" width="11" height="9"/></g>
+        <line x1="0" y1="53" x2="300" y2="53" stroke="#0a2b33" stroke-width="3"/>
       </svg>
     </div>
     <div class="region">Riyadh &middot; Saudi Arabia</div>
@@ -405,19 +349,18 @@
     <div class="why"><b>WHY IT MATTERS &mdash;</b> The capital&rsquo;s defences are being tested nightly.</div>
     <div class="footrow"><span class="src">Reuters &middot; Arab News &middot; Gulf News</span><span class="pills"><span class="pill official">OFFICIAL</span></span></div>
   </div>
-
   <div class="panel">
     <div class="scene">
       <span class="badge">10</span><span class="chip">DAY 6 STRIKE</span>
       <svg viewBox="0 0 300 56" preserveAspectRatio="xMidYMid slice">
-        <rect x="0" y="0" width="300" height="56" fill="#f1e7cf"/>
-        <rect x="36" y="9" width="34" height="42" rx="4" fill="#16324f"/>
+        <rect x="0" y="0" width="300" height="56" fill="#f4ecd2"/>
+        <rect x="36" y="9" width="34" height="42" rx="4" fill="#0e3a45"/>
         <rect x="43" y="15" width="20" height="11" fill="#f0c869"/>
-        <path d="M70,16 q15,-3 14,10 l0,10 q0,7 7,7 q6,0 6,-7 l0,-7" fill="none" stroke="#16324f" stroke-width="4.5"/>
+        <path d="M70,16 q15,-3 14,10 l0,10 q0,7 7,7 q6,0 6,-7 l0,-7" fill="none" stroke="#0e3a45" stroke-width="4.5"/>
         <rect x="142" y="23" width="38" height="11" fill="#5a4a33"/>
         <rect x="126" y="34" width="70" height="11" fill="#5a4a33"/>
-        <circle cx="146" cy="47" r="4" fill="#1c2a38"/><circle cx="176" cy="47" r="4" fill="#1c2a38"/>
-        <g><rect x="216" y="28" width="64" height="9" fill="#b3312a" transform="rotate(-4 248 32)"/><rect x="216" y="39" width="64" height="9" fill="#fbf4e2" stroke="#a08c5f" transform="rotate(3 248 43)"/></g>
+        <circle cx="146" cy="47" r="4" fill="#23272b"/><circle cx="176" cy="47" r="4" fill="#23272b"/>
+        <g><rect x="216" y="28" width="64" height="9" fill="#bf3f2a" transform="rotate(-4 248 32)"/><rect x="216" y="39" width="64" height="9" fill="#fdf8ea" stroke="#a08c5f" transform="rotate(3 248 43)"/></g>
         <line x1="0" y1="52" x2="300" y2="52" stroke="#a08c5f" stroke-width="2.5"/>
       </svg>
     </div>
@@ -427,20 +370,19 @@
     <div class="why"><b>WHY IT MATTERS &mdash;</b> Fuel prices have shut the country&rsquo;s roads &mdash; and the government has no quick exit.</div>
     <div class="footrow"><span class="src">Infobae &middot; ANF &middot; AA</span><span class="pills"><span class="pill confirmed">CONFIRMED</span></span></div>
   </div>
-
   <div class="panel">
     <div class="scene">
       <span class="badge">11</span><span class="chip">7 BERTHS DECIDED</span>
       <svg viewBox="0 0 300 56" preserveAspectRatio="xMidYMid slice">
         <rect x="0" y="0" width="300" height="56" fill="#dcebf5"/>
-        <rect x="0" y="40" width="300" height="16" fill="#2e7d46"/>
-        <line x1="0" y1="40" x2="300" y2="40" stroke="#fbf4e2" stroke-width="2"/>
-        <rect x="196" y="8" width="72" height="32" fill="none" stroke="#16324f" stroke-width="3.5"/>
-        <path d="M208,8 v32 M220,8 v32 M232,8 v32 M244,8 v32 M256,8 v32 M196,18 h72 M196,29 h72" stroke="#7fa3c4" stroke-width="1" fill="none"/>
-        <circle cx="96" cy="30" r="15" fill="#fbf4e2" stroke="#16324f" stroke-width="2.6"/>
-        <path d="M96,21 l6,4.5 l-2.3,7 h-7.4 l-2.3,-7 Z" fill="#16324f"/>
-        <path d="M96,21 L96,15.5 M102,25.5 L108,22 M93.7,32.5 L89,37 M98.3,32.5 L103,37 M90,25.5 L84,22" stroke="#16324f" stroke-width="1.8" fill="none"/>
-        <path d="M118,35 q24,-6 42,1" fill="none" stroke="#b3312a" stroke-width="2.4" stroke-dasharray="5 3"/>
+        <rect x="0" y="40" width="300" height="16" fill="#33784a"/>
+        <line x1="0" y1="40" x2="300" y2="40" stroke="#fdf8ea" stroke-width="2"/>
+        <rect x="196" y="8" width="72" height="32" fill="none" stroke="#0e3a45" stroke-width="3.5"/>
+        <path d="M208,8 v32 M220,8 v32 M232,8 v32 M244,8 v32 M256,8 v32 M196,18 h72 M196,29 h72" stroke="#86b6bd" stroke-width="1" fill="none"/>
+        <circle cx="96" cy="30" r="15" fill="#fdf8ea" stroke="#0e3a45" stroke-width="2.6"/>
+        <path d="M96,21 l6,4.5 l-2.3,7 h-7.4 l-2.3,-7 Z" fill="#0e3a45"/>
+        <path d="M96,21 L96,15.5 M102,25.5 L108,22 M93.7,32.5 L89,37 M98.3,32.5 L103,37 M90,25.5 L84,22" stroke="#0e3a45" stroke-width="1.8" fill="none"/>
+        <path d="M118,35 q24,-6 42,1" fill="none" stroke="#bf3f2a" stroke-width="2.4" stroke-dasharray="5 3"/>
       </svg>
     </div>
     <div class="region">Europe &middot; Football</div>
@@ -456,58 +398,72 @@
 <div class="band">
 
   <div class="mappanel">
-    <div class="maptitle"><span class="dia"></span>WHERE IT HAPPENED<span class="dia"></span></div>
-    <svg width="100%" height="76" viewBox="0 0 300 120" style="display:block;margin-top:1px;">
-      <defs><pattern id="wdots" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#16324f"/></pattern></defs>
-      <rect x="0" y="0" width="300" height="120" fill="#ece1c8"/>
-      <rect x="0" y="0" width="300" height="120" fill="url(#wdots)" opacity="0.25"/>
-      <g fill="#d8c69c" stroke="#b3a077" stroke-width="1">
-        <path d="M12,22 L60,14 L96,19 L100,34 L84,46 L66,58 L50,46 L24,43 L10,34 Z"/>
-        <path d="M66,64 L88,67 L86,86 L74,106 L63,90 L60,74 Z"/>
-        <path d="M136,53 L172,53 L180,70 L170,94 L150,98 L138,77 Z"/>
-        <path d="M134,21 L172,16 L182,29 L168,40 L146,40 L132,32 Z"/>
-        <path d="M176,14 L262,16 L276,35 L258,54 L222,54 L196,43 L178,30 Z"/>
-        <ellipse cx="228" cy="66" rx="7" ry="3.5"/>
-        <ellipse cx="244" cy="70" rx="6" ry="3"/>
-        <path d="M236,80 L272,78 L272,94 L244,96 Z"/>
-        <ellipse cx="284" cy="101" rx="4" ry="2.5"/>
+    <div class="maptitle">WHERE IT HAPPENED</div>
+    <svg width="100%" height="128" viewBox="0 14 720 256" style="display:block;margin-top:1px;">
+      <rect x="0" y="14" width="720" height="256" fill="#f2ead2"/>
+      <g stroke="#e9dfc2" stroke-width="1">
+        <path d="M60,14 V270 M120,14 V270 M180,14 V270 M240,14 V270 M300,14 V270 M360,14 V270 M420,14 V270 M480,14 V270 M540,14 V270 M600,14 V270 M660,14 V270"/>
+        <path d="M0,50 H720 M0,86 H720 M0,122 H720 M0,158 H720 M0,194 H720 M0,230 H720"/>
       </g>
-      <g font-family="Arial Narrow, Arial" font-size="7.5" font-weight="700" text-anchor="middle">
-        <g><circle cx="141" cy="59" r="6" fill="#b3312a"/><text x="141" y="61.5" fill="#fff">1</text></g>
-        <g><circle cx="110" cy="46" r="6" fill="#b3312a"/><text x="110" y="48.5" fill="#fff">2</text></g>
-        <g><circle cx="186" cy="27" r="6" fill="#b3312a"/><text x="186" y="29.5" fill="#fff">3</text></g>
-        <g><circle cx="203" cy="49" r="6" fill="#b3312a"/><text x="203" y="51.5" fill="#fff">4</text></g>
-        <g><circle cx="253" cy="43" r="6" fill="#b3312a"/><text x="253" y="45.5" fill="#fff">5</text></g>
-        <g><circle cx="47" cy="37" r="6" fill="#b3312a"/><text x="47" y="39.5" fill="#fff">6</text></g>
-        <g><circle cx="224" cy="51" r="6" fill="#b3312a"/><text x="224" y="53.5" fill="#fff">7</text></g>
-        <g><circle cx="214" cy="42" r="6" fill="#b3312a"/><text x="214" y="44.5" fill="#fff">8</text></g>
-        <g><circle cx="195" cy="55" r="6" fill="#b3312a"/><text x="195" y="57.5" fill="#fff">9</text></g>
-        <g><circle cx="72" cy="83" r="6" fill="#b3312a"/><text x="72" y="85.5" fill="#fff">10</text></g>
-        <g><circle cx="152" cy="26" r="6" fill="#b3312a"/><text x="152" y="28.5" fill="#fff">11</text></g>
+      <g fill="#d8c69c" stroke="#b3a077" stroke-width="2" stroke-linejoin="round">
+        <path d="M24,50 L38,40 L48,38 L78,40 L100,40 L120,42 L140,44 L160,42 L172,42 L180,48 L176,60 L172,66 L190,70 L202,78 L204,64 L206,56 L216,56 L230,60 L232,70 L240,76 L228,80 L220,90 L212,100 L208,110 L200,116 L202,124 L200,132 L194,126 L190,120 L180,122 L166,128 L170,142 L180,138 L186,138 L186,150 L194,162 L202,162 L194,150 L180,152 L170,148 L156,144 L150,140 L142,132 L133,121 L126,114 L116,106 L112,96 L112,86 L100,72 L90,66 L60,60 L44,64 L36,58 L28,60 Z"/>
+        <path d="M270,60 L280,52 L296,44 L316,40 L320,28 L306,20 L290,16 L262,20 L250,24 L240,36 L250,48 L256,58 Z"/>
+        <path d="M202,162 L216,156 L232,160 L244,166 L256,170 L260,180 L272,186 L290,196 L282,206 L280,222 L264,232 L254,246 L244,258 L236,262 L230,270 L226,280 L222,288 L216,288 L214,278 L214,266 L214,252 L218,238 L220,218 L210,208 L200,190 L198,178 L206,170 Z"/>
+        <path d="M340,118 L348,110 L360,108 L380,106 L382,112 L400,116 L420,118 L430,124 L438,138 L446,156 L462,156 L462,162 L456,170 L444,184 L440,200 L438,216 L432,224 L426,232 L422,238 L414,246 L400,250 L394,244 L390,234 L386,216 L384,206 L386,192 L378,182 L378,172 L372,172 L366,168 L354,170 L344,170 L334,164 L326,150 L326,140 L328,126 Z"/>
+        <path d="M448,204 L454,210 L458,220 L454,228 L450,230 L446,220 L446,212 Z"/>
+        <path d="M342,106 L342,92 L356,92 L358,88 L352,85 L360,80 L366,76 L374,72 L380,63 L392,64 L402,58 L404,50 L398,44 L404,39 L416,37 L430,40 L448,43 L468,41 L490,41 L508,35 L528,33 L548,27 L568,25 L588,33 L608,35 L628,37 L658,39 L678,39 L698,41 L714,47 L716,55 L706,58 L700,60 L688,62 L682,70 L678,76 L672,78 L668,71 L660,62 L647,66 L644,70 L642,80 L640,90 L630,92 L624,94 L616,99 L619,106 L615,111 L611,106 L607,101 L603,104 L600,110 L604,118 L600,126 L596,130 L588,136 L580,140 L576,146 L574,154 L579,158 L575,163 L568,165 L563,169 L567,178 L560,170 L557,160 L554,152 L548,146 L544,148 L542,136 L536,137 L529,143 L523,152 L521,161 L514,164 L508,152 L504,140 L500,136 L496,133 L492,130 L482,130 L474,128 L472,126 L464,123 L458,120 L462,127 L466,130 L473,132 L478,135 L470,146 L464,150 L456,152 L448,154 L446,156 L442,149 L438,138 L434,132 L430,124 L428,121 L430,117 L432,111 L427,109 L419,109 L413,105 L408,103 L407,108 L401,104 L398,100 L390,92 L385,90 L388,94 L395,99 L392,105 L387,100 L381,93 L375,92 L371,94 L366,94 L366,98 L359,103 L356,106 L351,108 Z"/>
+        <path d="M350,80 L356,74 L356,68 L352,63 L346,65 L347,72 L345,77 Z"/>
+        <path d="M340,76 L344,70 L349,70 L349,76 L344,79 L340,79 Z"/>
+        <path d="M315,53 L319,47 L333,47 L334,53 L326,55 Z"/>
+        <path d="M621,117 L626,113 L633,111 L639,108 L642,101 L642,94 L646,91 L643,90 L639,96 L637,104 L631,112 L626,115 Z"/>
+        <path d="M549,169 L555,176 L566,186 L573,193 L567,194 L559,184 L551,176 Z"/>
+        <path d="M573,193 L588,194 L589,199 L575,197 Z"/>
+        <path d="M579,178 L587,173 L595,177 L599,182 L595,187 L583,185 L578,181 Z"/>
+        <path d="M597,177 L604,178 L603,186 L597,185 Z"/>
+        <path d="M623,182 L637,184 L649,188 L655,194 L653,199 L643,197 L633,189 L624,187 Z"/>
+        <path d="M601,145 L605,147 L604,155 L600,153 Z"/>
+        <path d="M602,163 L607,164 L606,169 L601,167 Z"/>
+        <ellipse cx="522" cy="166" rx="3" ry="5"/>
+        <path d="M588,224 L586,232 L590,244 L596,250 L608,246 L618,244 L626,243 L632,250 L637,249 L641,256 L650,256 L654,255 L660,253 L662,247 L666,239 L666,231 L662,227 L658,219 L652,217 L646,210 L644,202 L643,213 L641,216 L633,211 L630,204 L624,202 L617,208 L611,208 L604,214 L597,219 Z"/>
+        <path d="M650,262 L658,261 L657,268 L651,267 Z"/>
+        <path d="M695,269 L704,265 L708,259 L712,253 L707,250 L703,257 L699,265 Z"/>
+      </g>
+      <g font-family="Arial Narrow, Arial" font-size="14" font-weight="700" text-anchor="middle">
+        <g><circle cx="327" cy="153" r="11" fill="#bf3f2a" stroke="#fdf8ea" stroke-width="2.5"/><text x="327" y="158" fill="#fff">1</text></g>
+        <g><circle cx="296" cy="132" r="11" fill="#bf3f2a" stroke="#fdf8ea" stroke-width="2.5"/><text x="296" y="137" fill="#fff">5</text></g>
+        <g><circle cx="421" cy="79" r="11" fill="#bf3f2a" stroke="#fdf8ea" stroke-width="2.5"/><text x="421" y="84" fill="#fff">2</text></g>
+        <g><circle cx="471" cy="126" r="11" fill="#bf3f2a" stroke="#fdf8ea" stroke-width="2.5"/><text x="471" y="131" fill="#fff">6</text></g>
+        <g><circle cx="600" cy="125" r="11" fill="#bf3f2a" stroke="#fdf8ea" stroke-width="2.5"/><text x="600" y="130" fill="#fff">7</text></g>
+        <g><circle cx="164" cy="118" r="11" fill="#bf3f2a" stroke="#fdf8ea" stroke-width="2.5"/><text x="164" y="123" fill="#fff">3</text></g>
+        <g><circle cx="516" cy="124" r="11" fill="#bf3f2a" stroke="#fdf8ea" stroke-width="2.5"/><text x="516" y="129" fill="#fff">4</text></g>
+        <g><circle cx="490" cy="119" r="11" fill="#bf3f2a" stroke="#fdf8ea" stroke-width="2.5"/><text x="490" y="124" fill="#fff">8</text></g>
+        <g><circle cx="447" cy="134" r="11" fill="#bf3f2a" stroke="#fdf8ea" stroke-width="2.5"/><text x="447" y="139" fill="#fff">9</text></g>
+        <g><circle cx="224" cy="213" r="11" fill="#bf3f2a" stroke="#fdf8ea" stroke-width="2.5"/><text x="224" y="218" fill="#fff">10</text></g>
+        <g><circle cx="380" cy="81" r="11" fill="#bf3f2a" stroke="#fdf8ea" stroke-width="2.5"/><text x="380" y="86" fill="#fff">11</text></g>
       </g>
     </svg>
     <div class="maplegend">
       <div>
         <b>1</b> Banjul<br>
-        <b>2</b> Global markets<br>
-        <b>3</b> Kyiv<br>
-        <b>4</b> Hormuz<br>
-        <b>5</b> Fuding<br>
-        <b>6</b> Fort Hood
+        <b>2</b> Kyiv<br>
+        <b>3</b> Fort Hood<br>
+        <b>4</b> Delhi<br>
+        <b>5</b> Global markets<br>
+        <b>6</b> Hormuz
       </div>
       <div>
-        <b>7</b> Delhi<br>
+        <b>7</b> Fuding<br>
         <b>8</b> Reko Diq<br>
         <b>9</b> Riyadh<br>
         <b>10</b> La Paz<br>
         <b>11</b> Europe<br>
       </div>
     </div>
-    <div class="mapnote">pins = panel numbers &middot; 2 is worldwide &mdash; pin in the Atlantic</div>
+    <div class="mapnote">pins = panel numbers &middot; 5 is worldwide &mdash; pin in the Atlantic</div>
   </div>
 
   <div class="alsopanel">
-    <div class="alsotitle"><span class="dia"></span>ALSO ON SATURDAY 5 DECEMBER &middot; 16 MORE<span class="dia"></span></div>
+    <div class="alsotitle">ALSO ON SATURDAY 5 DECEMBER &middot; 16 MORE</div>
     <div class="alsocols">
       <div class="alsocol">
         <div><b class="n">12</b> <b>Frankfurt:</b> Lagarde to leave the ECB to chair the World Economic Forum; she steps down 7 Feb <span class="src2">(Politico)</span></div>
@@ -541,7 +497,7 @@
 
 </div>
 
-<div class="datecheck"><span class="dia"></span><b>DATE CHECK</b> &mdash; Every item happened or was first reported on Saturday 5 December 2026, local time. Not 5 Dec, so left out: the Sarov nuclear-centre blast (3&ndash;4 Dec), the Tunisia migrant boat (wires dated 4 Dec), Sydney&rsquo;s 40&deg;C fire-ban day (4 Dec), the KwaZulu-Natal storm damage (4 Dec), Wall Street&rsquo;s Friday close and the Bolton sentence (both 4 Dec), India&rsquo;s rate rise (4 Dec).</div>
+<div class="datecheck"><b>DATE CHECK</b> &mdash; Every item happened or was first reported on Saturday 5 December 2026, local time. Not 5 Dec, so left out: the Sarov nuclear-centre blast (3&ndash;4 Dec), the Tunisia migrant boat (wires dated 4 Dec), Sydney&rsquo;s 40&deg;C fire-ban day (4 Dec), the KwaZulu-Natal storm damage (4 Dec), Wall Street&rsquo;s Friday close and the Bolton sentence (both 4 Dec), India&rsquo;s rate rise (4 Dec).</div>
 
 <div class="footline">
   <span><b>OFFICIAL</b> an authority&rsquo;s own word or count &middot; <b>CONFIRMED</b> two or more outlets &middot; <b>REPORTED</b> one outlet or monitor &middot; <b>CLAIM</b> one side&rsquo;s word, unverified &middot; <b>TODAY</b> scheduled for 5 Dec</span>
